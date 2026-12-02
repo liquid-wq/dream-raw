@@ -1347,7 +1347,7 @@ void SeiteInfo() {
     Abstand(4);
     if (theme::KnopfNeben("Fehler melden")) LinkOeffnen("https://github.com/liquid-wq/dream-raw/issues");
     Abstand(8);
-    Zeile("Programm", "DREAM-RAW 1.0.0");
+    Zeile("Programm", "DREAM-RAW 1.0.1");
     Zeile("Stand", buildinfo::string());
 }
 

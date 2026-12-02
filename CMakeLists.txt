@@ -6,7 +6,7 @@ add_link_options(-s)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_C_STANDARD 99)
 
-set(BUILD_NR 163)
+set(BUILD_NR 169)
 string(TIMESTAMP BUILD_DATUM "%Y-%m-%d")
 configure_file(src/buildinfo.h.in "${CMAKE_BINARY_DIR}/erzeugt/buildinfo.h" @ONLY)
 
